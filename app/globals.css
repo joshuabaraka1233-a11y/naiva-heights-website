@@ -138,3 +138,26 @@ body::before{
 .whatsapp-label small{font-size:10px!important;font-weight:600!important;color:rgba(255,255,255,.82)!important;letter-spacing:.2px!important}
 .whatsapp-arrow{width:25px!important;height:25px!important;margin-left:3px!important;display:grid!important;place-items:center!important;border-radius:50%!important;background:rgba(0,0,0,.13)!important;color:#fff!important}
 @media(max-width:650px){.floating-whatsapp{right:14px!important;bottom:90px!important;min-height:56px!important;padding:7px 13px 7px 8px!important;gap:9px!important}.floating-whatsapp .whatsapp-icon{width:38px!important;height:38px!important}}
+
+
+/* Replace the old dark grid with the supplied pale sky-to-white background style */
+html,body{min-height:100%;background:#eaf6ff!important;color:#34404b!important}
+body::before{
+ content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;transform:none!important;
+ background:linear-gradient(180deg,#8fc8f2 0%,#b9def8 36%,#e7f4ff 68%,#ffffff 100%)!important;
+}
+main{background:transparent!important}
+.header,.trust-bar{background:rgba(255,255,255,.58)!important;color:#34404b!important;border-color:rgba(255,255,255,.55)!important;backdrop-filter:blur(16px)}
+.trust-inner>a,.trust-rating,.trust-rating strong,.nav a{color:#34404b!important}
+.intro,.gallery-section,.enquiry,.feature-strip{background:rgba(255,255,255,.22)!important;color:#34404b!important}
+.intro h2,.section-heading h2,.enquiry h2,.feature h3,.intro-text p,.heading-note,.feature p,.enquiry-copy>p:not(.eyebrow){color:#34404b!important}
+.intro h2 em,.section-heading h2 em,.enquiry h2 em{color:#6C7A89!important}
+.enquiry-form{background:rgba(255,255,255,.72)!important;border:1px solid rgba(255,255,255,.75)!important;backdrop-filter:blur(16px)}
+.enquiry-form label,.form-top p,.form-disclaimer{color:#34404b!important}
+.enquiry-form input,.enquiry-form select,.enquiry-form textarea{background:rgba(255,255,255,.82)!important;color:#263746!important;border-color:rgba(108,122,137,.28)!important}
+.enquiry-form input::placeholder,.enquiry-form textarea::placeholder{color:#778896!important}
+.form-top{border-color:rgba(108,122,137,.22)!important}
+.menu-toggle{color:#34404b!important}
+.location-section{background:rgba(22,48,66,.88)!important}
+.footer{background:rgba(18,35,49,.94)!important}
+@media(max-width:650px){.nav{background:rgba(245,250,255,.96)!important}}
