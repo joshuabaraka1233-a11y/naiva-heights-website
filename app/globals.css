@@ -49,3 +49,34 @@ main{position:relative;background:transparent}
 .feature-strip{background:rgba(255,255,255,.91)!important}
 .enquiry-form{background:rgba(255,255,255,.97)!important}
 .footer{background:rgba(5,20,19,.94)!important}
+
+
+/* Apply the supplied dark teal grid look to every formerly white page area */
+:root{--ink:#f2f5f4;--muted:#c1cfcc;--paper:transparent;--cream:transparent}
+html,body{background:#061817!important;color:#f2f5f4}
+body::before{
+  background:
+    repeating-linear-gradient(75deg,transparent 0 54px,rgba(194,220,218,.13) 55px,transparent 57px 108px),
+    repeating-linear-gradient(-15deg,transparent 0 54px,rgba(194,220,218,.12) 55px,transparent 57px 108px),
+    radial-gradient(ellipse at 100% 18%,rgba(13,104,93,.55),transparent 42%),
+    radial-gradient(ellipse at 0% 82%,rgba(12,103,91,.55),transparent 39%),
+    linear-gradient(135deg,#080d10 0%,#092321 54%,#061211 100%)!important;
+}
+.header,.trust-bar,.nav{background:rgba(3,17,17,.78)!important;color:#f4f7f6;border-color:rgba(210,230,226,.18)!important}
+.nav a,.trust-inner>a,.trust-rating,.trust-rating strong{color:#eef4f2!important}
+.intro,.gallery-section,.enquiry,.feature-strip,.trust-bar{background:rgba(2,17,17,.38)!important;color:#f2f5f4}
+.intro h2,.section-heading h2,.enquiry h2,.feature h3,.intro-text p,.heading-note,.feature p,.enquiry-copy>p:not(.eyebrow){color:#f2f5f4!important}
+.intro h2 em,.section-heading h2 em,.enquiry h2 em{color:#9db7b2!important}
+.intro-label .thin-line{background:rgba(225,240,236,.28)}
+.enquiry-form{background:rgba(3,20,20,.76)!important;border:1px solid rgba(210,230,226,.22)}
+.enquiry-form label,.form-top p,.form-disclaimer{color:#e1ece9!important}
+.enquiry-form input,.enquiry-form select,.enquiry-form textarea{background:rgba(255,255,255,.08)!important;color:#fff!important;border-color:rgba(225,240,236,.28)!important}
+.enquiry-form input::placeholder,.enquiry-form textarea::placeholder{color:#b9c9c5}
+.enquiry-form select option{color:#14211f}
+.form-top{border-color:rgba(225,240,236,.22)}
+.menu-toggle{color:#fff}
+.button-light{background:#e8eef0;color:#27343b}
+.gallery-card{background:#102321}
+.location-section{background:rgba(4,22,21,.88)}
+.footer{background:rgba(2,13,13,.94)!important}
+@media(max-width:650px){.nav{background:rgba(3,17,17,.96)!important}}
