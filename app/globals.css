@@ -28,3 +28,24 @@
 .photo-caption small,.hero-note,.footer-bottom,.form-top p{letter-spacing:1.6px}
 .brand{font-weight:700}
 .brand b{font-weight:800}
+
+
+/* Full-site atmospheric backdrop inspired by the supplied dark teal grid image */
+html,body{background:#061817!important}
+body{position:relative;background:transparent!important}
+body::before{
+  content:"";position:fixed;inset:-12%;z-index:-1;pointer-events:none;
+  background:
+    repeating-linear-gradient(75deg,transparent 0 54px,rgba(194,220,218,.12) 55px,transparent 57px 108px),
+    repeating-linear-gradient(-15deg,transparent 0 54px,rgba(194,220,218,.11) 55px,transparent 57px 108px),
+    radial-gradient(ellipse at 100% 18%,rgba(13,104,93,.48),transparent 42%),
+    radial-gradient(ellipse at 0% 82%,rgba(12,103,91,.5),transparent 39%),
+    linear-gradient(135deg,#080d10 0%,#092321 54%,#061211 100%);
+  transform:rotate(-1deg) scale(1.08);
+}
+main{position:relative;background:transparent}
+.header,.trust-bar{background:rgba(255,255,255,.96)!important;backdrop-filter:blur(12px)}
+.intro,.gallery-section,.enquiry{background:rgba(255,255,255,.94)}
+.feature-strip{background:rgba(255,255,255,.91)!important}
+.enquiry-form{background:rgba(255,255,255,.97)!important}
+.footer{background:rgba(5,20,19,.94)!important}
