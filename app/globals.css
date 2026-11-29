@@ -18,3 +18,13 @@
 .floating-whatsapp:hover{transform:translateY(-3px);box-shadow:0 12px 32px rgba(18,44,29,.3)}
 .whatsapp-icon{width:20px;height:20px;border:1.7px solid #fff;border-radius:50%;display:grid;place-items:center;font-size:17px;line-height:1}
 @media(max-width:650px){.trust-inner{padding:11px 7%;align-items:flex-start;flex-direction:column;gap:8px}.trust-rating{gap:7px;font-size:10px}.trust-stars{font-size:12px}.floating-whatsapp{right:14px;bottom:14px;padding:12px 15px}}
+
+
+/* Stronger typography for the brand tagline and supporting small text */
+.brand small{font-weight:800;letter-spacing:3px;color:var(--slate,#6C7A89)}
+.eyebrow,.hero-note,.photo-caption small,.form-top p,.form-disclaimer,
+.footer-bottom,.trust-rating,.trust-inner>a,.nav a,.header-cta,
+.enquiry-form label,.heading-note,.feature p{font-weight:700}
+.photo-caption small,.hero-note,.footer-bottom,.form-top p{letter-spacing:1.6px}
+.brand{font-weight:700}
+.brand b{font-weight:800}
