@@ -1,7 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import { ArrowDown, ArrowRight, Check, ChevronLeft, ChevronRight, MapPin, Menu, Phone, ShieldCheck, Sparkles, Wifi, X } from "lucide-react";
+import { ArrowDown, ArrowRight, Check, ChevronLeft, ChevronRight, MapPin, Menu, Phone, ShieldCheck, Sparkles, Wifi, X, Home, CalendarDays, MessageCircle, Images, Building2 } from "lucide-react";
 
 const photos = [
   { src: "/naiva_heights_final_photos/01-lounge-red-sofa.jpg", title: "A welcoming lounge", type: "Living spaces" },
@@ -49,11 +49,23 @@ export default function Home() {
     <main>
       <header className="header">
         <a href="#" className="brand brand-logo" aria-label="Naiva Heights home"><img src="/naiva-heights-logo.svg" alt="Naiva Heights — Stay a Little Longer"/></a>
-        <nav className={menuOpen ? "nav nav-open" : "nav"}>{nav.map(n => <a key={n.href} href={n.href} onClick={() => setMenuOpen(false)}>{n.label}</a>)}</nav>
         <a className="header-cta" href="#enquire">Enquire now <ArrowRight size={16}/></a>
-        <button className="menu-toggle" aria-label="Toggle navigation" onClick={() => setMenuOpen(!menuOpen)}>{menuOpen ? <X/> : <Menu/>}</button>
       </header>
 
+
+      <nav className="floating-dock" aria-label="Main navigation">
+        <div className="dock-rail dock-rail-soft">
+          <a href="#" aria-label="Home" title="Home"><Home size={19}/></a>
+          <a href="#apartments" aria-label="Apartments" title="Apartments"><Building2 size={19}/></a>
+          <a href="#gallery" aria-label="Gallery" title="Gallery"><Images size={19}/></a>
+        </div>
+        <div className="dock-rail dock-rail-dark">
+          <a href="#amenities" aria-label="Amenities" title="Amenities"><Sparkles size={19}/></a>
+          <a href="#location" aria-label="Location" title="Location"><MapPin size={19}/></a>
+          <a href="#enquire" className="dock-active" aria-label="Make an enquiry" title="Make an enquiry"><CalendarDays size={19}/></a>
+          <a href="https://wa.me/254798940055?text=Hello%20Naiva%20Heights%2C%20I%27d%20like%20to%20enquire." target="_blank" rel="noreferrer" aria-label="WhatsApp" title="WhatsApp"><MessageCircle size={19}/></a>
+        </div>
+      </nav>
       <section className="trust-bar" aria-label="Guest rating">
         <div className="trust-inner">
           <div className="trust-rating"><span className="trust-stars" aria-label="4.3 out of 5 stars">★★★★★</span><strong>4.3/5</strong><span className="trust-divider">|</span><span>66 Google reviews</span></div>
