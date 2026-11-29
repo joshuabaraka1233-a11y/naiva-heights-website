@@ -48,7 +48,7 @@ export default function Home() {
   return (
     <main>
       <header className="header">
-        <a href="#" className="brand"><span className="brand-mark">N</span><span>NAIVA <b>HEIGHTS</b><small>STAY A LITTLE LONGER</small></span></a>
+        <a href="#" className="brand brand-logo" aria-label="Naiva Heights home"><img src="/naiva-heights-logo.svg" alt="Naiva Heights — Stay a Little Longer"/></a>
         <nav className={menuOpen ? "nav nav-open" : "nav"}>{nav.map(n => <a key={n.href} href={n.href} onClick={() => setMenuOpen(false)}>{n.label}</a>)}</nav>
         <a className="header-cta" href="#enquire">Enquire now <ArrowRight size={16}/></a>
         <button className="menu-toggle" aria-label="Toggle navigation" onClick={() => setMenuOpen(!menuOpen)}>{menuOpen ? <X/> : <Menu/>}</button>
@@ -91,7 +91,7 @@ export default function Home() {
 
       <a className="floating-whatsapp" href="https://wa.me/254798940055?text=Hello%20Naiva%20Heights%2C%20I%27d%20like%20to%20enquire%20about%20a%20stay." target="_blank" rel="noreferrer" aria-label="Chat with Naiva Heights on WhatsApp"><span className="whatsapp-icon">◔</span><span>WhatsApp us</span></a>
 
-      <footer className="footer"><div className="footer-main"><a href="#" className="brand brand-footer"><span className="brand-mark">N</span><span>NAIVA <b>HEIGHTS</b><small>STAY A LITTLE LONGER</small></span></a><p>Comfortable apartment living<br/>in the heart of Naivasha.</p><a href="https://wa.me/254798940055" className="footer-contact">Start a conversation <ArrowRight size={16}/></a></div><div className="footer-bottom"><span>© {new Date().getFullYear()} Naiva Heights. All rights reserved.</span><span>KARAGITA · NAIVASHA · KENYA</span></div></footer>
+      <footer className="footer"><div className="footer-main"><a href="#" className="brand brand-footer brand-logo" aria-label="Naiva Heights home"><img src="/naiva-heights-logo.svg" alt="Naiva Heights — Stay a Little Longer"/></a><p>Comfortable apartment living<br/>in the heart of Naivasha.</p><a href="https://wa.me/254798940055" className="footer-contact">Start a conversation <ArrowRight size={16}/></a></div><div className="footer-bottom"><span>© {new Date().getFullYear()} Naiva Heights. All rights reserved.</span><span>KARAGITA · NAIVASHA · KENYA</span></div></footer>
 
       {activePhoto!==null&&<div className="lightbox" role="dialog" aria-modal="true" onClick={()=>setActivePhoto(null)}><button className="lightbox-close" aria-label="Close"><X/></button><button className="lightbox-arrow prev" aria-label="Previous" onClick={e=>{e.stopPropagation();setActivePhoto((activePhoto+photos.length-1)%photos.length)}}><ChevronLeft/></button><img src={photos[activePhoto].src} alt={photos[activePhoto].title} onClick={e=>e.stopPropagation()}/><button className="lightbox-arrow next" aria-label="Next" onClick={e=>{e.stopPropagation();setActivePhoto((activePhoto+1)%photos.length)}}><ChevronRight/></button><p>{photos[activePhoto].title} <span>{activePhoto+1} / {photos.length}</span></p></div>}
     </main>
