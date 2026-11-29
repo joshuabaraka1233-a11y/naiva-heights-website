@@ -1,7 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import { ArrowDown, ArrowRight, Check, ChevronLeft, ChevronRight, MapPin, Menu, Phone, ShieldCheck, Sparkles, Wifi, X, Home, CalendarDays, MessageCircle, Images, Building2 } from "lucide-react";
+import { ArrowDown, ArrowRight, Check, ChevronLeft, ChevronRight, MapPin, Menu, Phone, ShieldCheck, Sparkles, Wifi, X, Home as HomeIcon, CalendarDays, MessageCircle, Images, Building2 } from "lucide-react";
 
 const photos = [
   { src: "/naiva_heights_final_photos/01-lounge-red-sofa.jpg", title: "A welcoming lounge", type: "Living spaces" },
@@ -55,7 +55,7 @@ export default function Home() {
 
       <nav className="floating-dock" aria-label="Main navigation">
         <div className="dock-rail dock-rail-soft">
-          <a href="#" aria-label="Home" title="Home"><Home size={19}/></a>
+          <a href="#" aria-label="Home" title="Home"><HomeIcon size={19}/></a>
           <a href="#apartments" aria-label="Apartments" title="Apartments"><Building2 size={19}/></a>
           <a href="#gallery" aria-label="Gallery" title="Gallery"><Images size={19}/></a>
         </div>
